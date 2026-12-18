@@ -100,19 +100,6 @@ See [`db/schema.sql`](db/schema.sql) for the full schema.
 
 ---
 
-## Demo
-
-A live demo is available at [traceroot.io](https://traceroot.io). Use the following credentials to log in, or click **Try Demo Account** on the login page.
-
-| Field    | Value               |
-| -------- | ------------------- |
-| Email    | `demo@traceroot.io` |
-| Password | `demo123`           |
-
-> The demo account is read-only seeded data. Feel free to explore — any changes you make are scoped to the demo company.
-
----
-
 
 ---
 
