@@ -2,8 +2,6 @@
 
 Inventory management platform built for cannabis operators in regulated markets.
 
-**Live demo:** [traceroot.io](https://traceroot.io)
-
 ---
 
 ## The Problem
